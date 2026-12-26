@@ -1,5 +1,5 @@
 <h3>
-  Burak Yıldız · <b>AI / ML Engineer</b>
+  Burak Yıldız · <b>AI Engineer</b>
 </h3>
 
 <p>
